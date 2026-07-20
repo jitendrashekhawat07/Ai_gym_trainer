@@ -1,0 +1,31 @@
+#python
+
+__pycache__/
+*.__pyc 
+
+#virtual environment
+
+venv/
+.env/
+
+#os files
+.DS_Store
+Thumbs.db
+
+#Database
+
+Main App/data.db
+
+#logs
+
+*.log
+
+
+
+.env
+.venv/
+__pycache__/
+*.pyc
+*.db
+.vscode/
+.idea/
